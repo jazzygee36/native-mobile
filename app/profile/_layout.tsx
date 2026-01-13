@@ -1,12 +1,15 @@
-import { Stack } from "expo-router";
+import { Tabs } from "expo-router";
 import React from "react";
 import { StyleSheet } from "react-native";
 
-export default function ProfileLayout() {
+export default function TabsLayout() {
   return (
-    <Stack>
-      <Stack.Screen name="index" options={{ headerShown: false }} />
-    </Stack>
+    <>
+      <Tabs>
+        {/* <Tabs.Screen name="index" options={{ headerShown: false }} /> */}
+        <Tabs.Screen name="me" options={{ headerShown: false }} />
+      </Tabs>
+    </>
   );
 }
 
